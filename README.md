@@ -1,18 +1,15 @@
-# HOT128 Aplikasi Android
+# HOT128 Android — Revisi informasi produk
 
-Dokumentasi informasi perangkat lunak HOT128 dalam konteks aplikasi Android dan teknologi web H5.
+Desain Ultra Premium, CSS, JavaScript dan aset dipertahankan dari paket sebelumnya. Konten direstrukturisasi menjadi sepuluh bagian.
 
-## Ruang Lingkup Dokumentasi
+## Edit manual
 
-- Karakteristik paket aplikasi Android (APK).
-- Kompatibilitas sistem operasi dan perangkat.
-- Perbedaan aplikasi Android dan teknologi H5.
-- Pengelolaan izin aplikasi dan privasi.
-- Integritas perangkat lunak dan risiko penggunaan.
+Di index.html, cari `data-field=`. Isi keterangan hanya berdasarkan dokumentasi yang dapat dibuktikan. `Belum tersedia` adalah status informasi, bukan spesifikasi aplikasi. Sinkronkan status ringkasan dan FAQ apabila data sudah berubah. Jangan mengubah judul, meta description atau JSON-LD menjadi klaim versi terbaru atau CS 24/7 apabila belum didukung sumber.
 
-## Referensi Teknis
+## Deploy
 
-- Android Developers: https://developer.android.com/
-- MDN Web Docs: https://developer.mozilla.org/
+Unggah isi ZIP ke root repository main. Canonical tetap https://hot128app.github.io/unduhaplikasi/. URL publik belum diuji. robots.txt di subfolder project bukan aturan root host.
 
-Dokumentasi ini bersifat informasional dan tidak mendistribusikan berkas APK.
+## Batas dokumentasi
+
+Halaman bersifat informasional, tidak menyediakan APK atau tautan unduhan. Nomor versi, katalog dan jam CS belum dikonfirmasi. Aset sebelumnya dipertahankan.
